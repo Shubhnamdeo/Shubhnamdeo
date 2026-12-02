@@ -1,29 +1,90 @@
-# Hi, I'm Shubh 👋
+<div align="center">
 
-I'm a student developer from Mumbai interested in **generative AI, cloud, and Salesforce**. I enjoy building practical projects that make learning and everyday tasks more interactive.
+# 👋 Hey, I'm Shubh!
 
-- 🌱 Currently exploring **Gen AI and cloud technologies**
-- 🛠️ Building with **JavaScript, Python, and Salesforce**
-- 🌐 Portfolio: [shubhnamdeo.github.io/portfolio-shubh](https://shubhnamdeo.github.io/portfolio-shubh/)
+### Student Developer • Mumbai, India • Building useful things with code
 
-## Featured projects
+I’m interested in **Generative AI, Cloud, and Salesforce**. I like turning ideas into practical, interactive web experiences—from learning tools to real-world client projects.
 
-### [Toppers Matrix Classes](https://toppers-matrix-classes.onrender.com/)
-A client project: a public web app for Toppers Matrix Classes.  
-[Visit the live app](https://toppers-matrix-classes.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-6C63FF?style=for-the-badge)](https://shubhnamdeo.github.io/portfolio-shubh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubh-namdeo-8a9902186/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo)
 
-### [N-Type](https://github.com/Shubhnamdeo/N-Type)
-A typing practice platform with lessons, timed tests, and optional AI-generated learning passages.  
-[Try the live demo](https://shubhnamdeo.github.io/N-Type/)
+</div>
 
-### [VoteSmart — Voting Education Game](https://github.com/Shubhnamdeo/voting-education-app)
-An interactive game that teaches young people about India's voting process, with quizzes and an AI-powered election assistant.  
-[Try the live demo](https://shubhnamdeo.github.io/voting-education-app/)
+---
 
-### [Event Management System](https://github.com/Shubhnamdeo/Event-Management-System-)
-A Salesforce project focused on managing events.
+## 🚀 A little about me
 
-## Find me
+- 🎓 Student developer who learns by **designing, building, and improving** real projects
+- 🤖 Exploring **Generative AI** and ways to make learning more engaging
+- ☁️ Growing my skills in **Cloud technologies** and **Salesforce**
+- 🧩 Interested in useful, accessible web apps with thoughtful user experiences
+- 📍 Based in **Mumbai, India**
 
-[Portfolio](https://shubhnamdeo.github.io/portfolio-shubh/) ·
-[LinkedIn](https://www.linkedin.com/in/shubh-namdeo-8a9902186/)
+## 🧰 Tools & technologies
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,git,github)](https://skillicons.dev)
+
+**Also exploring:** Salesforce · Generative AI · Cloud
+
+</div>
+
+## ✨ Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Toppers Matrix Classes
+A public web app I built for a client, designed for Toppers Matrix Classes.
+
+[![Open live app](https://img.shields.io/badge/🌐_Open_live_app-Visit-2EA44F?style=for-the-badge)](https://toppers-matrix-classes.onrender.com/)
+
+</td>
+<td width="50%" valign="top">
+
+### ⌨️ N-Type
+A typing-practice platform featuring lessons, timed tests, and optional AI-generated learning passages.
+
+[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/N-Type)
+[![Play demo](https://img.shields.io/badge/⚡_Try_it-Live_demo-2EA44F?style=for-the-badge)](https://shubhnamdeo.github.io/N-Type/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗳️ VoteSmart
+An interactive game that teaches young people about India's voting process, with quizzes and an AI-powered election assistant.
+
+[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/voting-education-app)
+[![Play demo](https://img.shields.io/badge/⚡_Try_it-Live_demo-2EA44F?style=for-the-badge)](https://shubhnamdeo.github.io/voting-education-app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 Event Management System
+A Salesforce project focused on event management.
+
+[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/Event-Management-System-)
+
+</td>
+</tr>
+</table>
+
+## 🌱 What I'm working toward
+
+Building stronger skills in **AI, cloud, and Salesforce** while creating projects that solve real problems and make technology easier to use.
+
+<div align="center">
+
+### Thanks for stopping by! ✨
+
+*Feel free to explore my projects or connect with me.*
+
+[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-6C63FF?style=for-the-badge)](https://shubhnamdeo.github.io/portfolio-shubh/)
+
+</div>
