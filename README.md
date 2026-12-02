@@ -8,6 +8,10 @@ I'm a student developer from Mumbai interested in **generative AI, cloud, and Sa
 
 ## Featured projects
 
+### [Toppers Matrix Classes](https://toppers-matrix-classes.onrender.com/)
+A client project: a public web app for Toppers Matrix Classes.  
+[Visit the live app](https://toppers-matrix-classes.onrender.com/)
+
 ### [N-Type](https://github.com/Shubhnamdeo/N-Type)
 A typing practice platform with lessons, timed tests, and optional AI-generated learning passages.  
 [Try the live demo](https://shubhnamdeo.github.io/N-Type/)
