@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Shubh!
 
-### Student Developer • Mumbai, India • Building useful things with code
+### Developer • Mumbai, India • Building useful things with code
 
 I’m interested in **Generative AI, Cloud, and Salesforce**. I like turning ideas into practical, interactive web experiences—from learning tools to real-world client projects.
 
