@@ -1,90 +1,63 @@
 <div align="center">
 
-# 👋 Hey, I'm Shubh!
+# Hey, I'm Shubh 👋
 
-### Developer • Mumbai, India • Building useful things with code
+### Developer in Mumbai, India — building useful things with code
 
-I’m interested in **Generative AI, Cloud, and Salesforce**. I like turning ideas into practical, interactive web experiences—from learning tools to real-world client projects.
+I enjoy turning ideas into practical web experiences, especially around **AI, learning, and career tools**. I learn by building, shipping, and improving real projects.
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-6C63FF?style=for-the-badge)](https://shubhnamdeo.github.io/portfolio-shubh/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubh-namdeo-8a9902186/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo)
 
+**Jump to:** [Featured projects](#-featured-projects) · [More projects](#-more-projects) · [Tools](#-tools--technologies) · [About me](#-about-me)
+
 </div>
 
 ---
 
-## 🚀 A little about me
+## 🚀 Featured projects
 
-- 🎓 Student developer who learns by **designing, building, and improving** real projects
-- 🤖 Exploring **Generative AI** and ways to make learning more engaging
-- ☁️ Growing my skills in **Cloud technologies** and **Salesforce**
-- 🧩 Interested in useful, accessible web apps with thoughtful user experiences
-- 📍 Based in **Mumbai, India**
+A few things I've been building lately. **Try the live apps** or open the source to see how they work.
+
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **[JDMatcher](https://github.com/Shubhnamdeo/jdresume-ai)** | A private, browser-based resume and job-description matcher. Get an ATS match score, spot missing skills, and see suggested bullet rewrites. Resume analysis stays on your device. | [🚀 Try it](https://shubhnamdeo.github.io/jdresume-ai/) · [💻 Source](https://github.com/Shubhnamdeo/jdresume-ai) |
+| **[SR Builder](https://github.com/Shubhnamdeo/sr-builder)** | An AI-assisted LaTeX resume studio with multi-format resume import, live editing, and document generation. | [🚀 Open the studio](https://shubhnamdeo.github.io/sr-builder/) · [💻 Source](https://github.com/Shubhnamdeo/sr-builder) |
+| **[N-Type](https://github.com/Shubhnamdeo/N-Type)** | A typing-practice platform with lessons, timed tests, and optional AI-generated learning passages. | [⌨️ Try it](https://shubhnamdeo.github.io/N-Type/) · [💻 Source](https://github.com/Shubhnamdeo/N-Type) |
+
+<details>
+<summary>✨ More projects — open to explore</summary>
+
+- **[Portfolio](https://shubhnamdeo.github.io/portfolio-shubh/)** — my personal portfolio and project hub.
+- **[VoteSmart](https://github.com/Shubhnamdeo/voting-education-app)** — an interactive game about India's voting process, with quizzes and an AI-powered election assistant. [Play the demo](https://shubhnamdeo.github.io/voting-education-app/).
+- **[Toppers Matrix Classes](https://toppers-matrix-classes.onrender.com/)** — a public website built for a client.
+- **[Event Management System](https://github.com/Shubhnamdeo/Event-Management-System-)** — a Salesforce-focused event management project.
+
+</details>
 
 ## 🧰 Tools & technologies
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,git,github)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=js,html,css,ts,react,python,git,github)](https://skillicons.dev)
 
-**Also exploring:** Salesforce · Generative AI · Cloud
+**Also exploring:** Generative AI · Cloud · Salesforce
 
 </div>
 
-## ✨ Featured projects
+## 👋 About me
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 Toppers Matrix Classes
-A public web app I built for a client, designed for Toppers Matrix Classes.
-
-[![Open live app](https://img.shields.io/badge/🌐_Open_live_app-Visit-2EA44F?style=for-the-badge)](https://toppers-matrix-classes.onrender.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### ⌨️ N-Type
-A typing-practice platform featuring lessons, timed tests, and optional AI-generated learning passages.
-
-[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/N-Type)
-[![Play demo](https://img.shields.io/badge/⚡_Try_it-Live_demo-2EA44F?style=for-the-badge)](https://shubhnamdeo.github.io/N-Type/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗳️ VoteSmart
-An interactive game that teaches young people about India's voting process, with quizzes and an AI-powered election assistant.
-
-[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/voting-education-app)
-[![Play demo](https://img.shields.io/badge/⚡_Try_it-Live_demo-2EA44F?style=for-the-badge)](https://shubhnamdeo.github.io/voting-education-app/)
-
-</td>
-<td width="50%" valign="top">
-
-### 📅 Event Management System
-A Salesforce project focused on event management.
-
-[![Explore project](https://img.shields.io/badge/💻_Explore_project-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shubhnamdeo/Event-Management-System-)
-
-</td>
-</tr>
-</table>
-
-## 🌱 What I'm working toward
-
-Building stronger skills in **AI, cloud, and Salesforce** while creating projects that solve real problems and make technology easier to use.
+- 🎓 Student developer who learns by designing, building, and improving real projects
+- 🤖 Exploring generative AI and ways to make learning more engaging
+- ☁️ Growing my skills in cloud technologies and Salesforce
+- 🧩 Interested in useful web apps with thoughtful user experiences
+- 📍 Mumbai, India
 
 <div align="center">
 
 ### Thanks for stopping by! ✨
 
-*Feel free to explore my projects or connect with me.*
-
-[![Portfolio](https://img.shields.io/badge/Explore_my_portfolio-6C63FF?style=for-the-badge)](https://shubhnamdeo.github.io/portfolio-shubh/)
+[![Explore my portfolio](https://img.shields.io/badge/Explore_my_portfolio-6C63FF?style=for-the-badge)](https://shubhnamdeo.github.io/portfolio-shubh/)
 
 </div>
