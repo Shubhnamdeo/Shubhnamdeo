@@ -26,8 +26,10 @@ A few things I've been building lately. **Try the live apps** or open the source
 | **[SR Builder](https://github.com/Shubhnamdeo/sr-builder)** | An AI-assisted LaTeX resume studio with multi-format resume import, live editing, and document generation. | [🚀 Open the studio](https://shubhnamdeo.github.io/sr-builder/) · [💻 Source](https://github.com/Shubhnamdeo/sr-builder) |
 | **[N-Type](https://github.com/Shubhnamdeo/N-Type)** | A typing-practice platform with lessons, timed tests, and optional AI-generated learning passages. | [⌨️ Try it](https://shubhnamdeo.github.io/N-Type/) · [💻 Source](https://github.com/Shubhnamdeo/N-Type) |
 
+## ✨ More projects
+
 <details>
-<summary>✨ More projects — open to explore</summary>
+<summary>Open the project list</summary>
 
 - **[Portfolio](https://shubhnamdeo.github.io/portfolio-shubh/)** — my personal portfolio and project hub.
 - **[VoteSmart](https://github.com/Shubhnamdeo/voting-education-app)** — an interactive game about India's voting process, with quizzes and an AI-powered election assistant. [Play the demo](https://shubhnamdeo.github.io/voting-education-app/).
